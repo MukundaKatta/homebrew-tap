@@ -1,0 +1,31 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Ruby / Homebrew
+*.gem
+*.rbc
+/.bundle/
+/vendor/bundle/
+.ruby-version
+.ruby-gemset
+
+# Python (scripts/)
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Logs / temp
+*.log
+*.tmp
